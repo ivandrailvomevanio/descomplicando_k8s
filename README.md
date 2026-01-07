@@ -1,2 +1,2 @@
-# descomplicando_k8s
+# Descomplicando_k8s
 Treinamento Descomplicando Kubernets - Jefferson
